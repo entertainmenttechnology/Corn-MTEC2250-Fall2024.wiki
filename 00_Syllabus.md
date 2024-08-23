@@ -13,7 +13,7 @@ Location: On-Campus in Voorhees V-225
 Modality: Fully In-Person  
 Professor: Josh Corn  
 Course site: [https://github.com/entertainmenttechnology/Corn-MTEC2250-Fall2024](https://github.com/entertainmenttechnology/Corn-MTEC2250-Fall2024)  
-Slack: [https://mtec2250-fa24-f.slack.com/](https://mtec2250-fa24-f.slack.com/)  
+Discord: Email me for an invite link  
 Email: [joshua.corn65@citytech.cuny.edu](mailto:joshua.corn65@citytech.cuny.edu)  
 Office hours: Fridays 2-3PM + by appointment 
 Sign up for office hour time slots through the Calendly link: [https://calendly.com/jcorn-officehours](https://calendly.com/jcorn-officehours)
@@ -57,13 +57,13 @@ While trying out new methods for communication and working together, it will be 
 -   Safety glasses - I recommend [these](https://www.amazon.com/BK310AF-Polycarbonate-Anti-Fog-Safety-Non-Slip/dp/B009A658JS/) unless you wear glasses in which case you can take a look at [these](https://www.amazon.com/Gateway-Safety-6980-Glasses-Protective/dp/B00FA4RB12/ref=sr_1_7?crid=12CTCESB9L3QX). Please confirm the measurements of your glasses before purchasing to ensure they will fit over top.
 -   External storage device, or cloud-based storage, for backing up your work
 -   A sketchbook, or paper to sketch with and a pencil with eraser
--   Software and accounts: Slack, Github, Google Drive
+-   Software and accounts: Discord, Github, Google Drive
 
 ### EXPECTATIONS
 
 By signing up for this class, you are making **a commitment to fully participate, support your classmates as best you can, and do your part in creating a positive working environment.** For our course to run smoothly, everyone must:
 
--   Check Slack regularly for group and private messages.
+-   Check Discord regularly for group and private messages.
 -   Check class GitHub regularly for posted tasks and assignments.
 -   Back up work regularly.
 -   Arrive on time, ready to participate and contribute.
@@ -73,19 +73,19 @@ By signing up for this class, you are making **a commitment to fully participate
 
 ### COMMUNICATION
 
--   **To contact your instructor with a brief, private question or message**, send a DM (Direct Message) through Slack. This is preferred over email.
--   **If you have a question that may be relevant to the group**, post in the #general channel on Slack for all to see and comment on.
--   **Use Slack for easy communications with your classmates** as well—you can DM individuals or selected groups.
+-   **To contact your instructor with a brief, private question or message**, send a DM (Direct Message) through Discord. This is preferred over email.
+-   **If you have a question that may be relevant to the group**, post in the #general channel on Discord for all to see and comment on.
+-   **Use Discord for easy communications with your classmates** as well—you can DM individuals or selected groups.
 -   **To discuss a longer matter with your instructor**, DM to set up an appointment for office hours.
 -   **If you have a tech support question**, post in the #techsupport channel or DM our CLT for assistance.
 
 ### PARTICIPATION POLICY (The Rules + Regulations for Keeping the Ship Sailing)
 
 -   As **our work is interdependent**, it is critical for everyone to be fully present, participating, and engaging in the course.
--   If absent from class, this will impact other students and lab activities. **If you will be late or absent, DM your instructor via Slack ASAP.**
+-   If absent from class, this will impact other students and lab activities. **If you will be late or absent, DM your instructor via Discord ASAP.**
 -   **Absences may be excused in the following cases:** illness, religious observance with advanced notice, and on a case-by-case basis for other critical events and extenuating circumstances.
 -   In the case of an absence, check GitHub and **contact a classmate to catch up** on what you missed. Contact the instructor if you have additional questions.
--   Each student is asked to play their part in supporting our class, by **contributing regularly to peer groups** in class and on Slack, for feedback and technical support.
+-   Each student is asked to play their part in supporting our class, by **contributing regularly to peer groups** in class and on Discord, for feedback and technical support.
 -   **Midterm and Final Project critiques are mandatory and cannot be made up.** Missing a critique will result in a deduction of one letter grade for the corresponding project.
 
 ### GRADING
@@ -126,7 +126,7 @@ The [Counseling Services Center](http://www.citytech.cuny.edu/counseling/) suppo
 
 **Part I. Name + Pronoun Usage** This course consists of individual work and group discussion. We must therefore strive to create an atmosphere of inclusion and mutual respect: all students will have their chosen gender pronoun(s) and chosen name recognized. If the class roster does not align with your name, gender, and/or pronouns, please inform the instructor.
 
-**Part II. Inclusivity Statement** It is my intent that students from all diverse backgrounds and perspectives be well-served by this course, that students’ learning needs be addressed both in and out of class, and that the diversity that the students bring to this class be viewed as an asset, resource, strength, and benefit, rather than a checklist item or worse, a hindrance. It is my intent to present materials and activities that are respectful of diversity: gender identity, sexuality, disability, age, socioeconomic status, ethnicity, race, nationality, religion, and culture. Your suggestions are encouraged and appreciated. Please let me know ways to improve the effectiveness of the course for you personally, or for other students or student groups. Feel free to reach out to me via email or Slack at any time about any issues concerning you or with any such ideas.
+**Part II. Inclusivity Statement** It is my intent that students from all diverse backgrounds and perspectives be well-served by this course, that students’ learning needs be addressed both in and out of class, and that the diversity that the students bring to this class be viewed as an asset, resource, strength, and benefit, rather than a checklist item or worse, a hindrance. It is my intent to present materials and activities that are respectful of diversity: gender identity, sexuality, disability, age, socioeconomic status, ethnicity, race, nationality, religion, and culture. Your suggestions are encouraged and appreciated. Please let me know ways to improve the effectiveness of the course for you personally, or for other students or student groups. Feel free to reach out to me via email or Discord at any time about any issues concerning you or with any such ideas.
 
 ### COURSE SCHEDULE / CALENDAR
 
